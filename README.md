@@ -1,99 +1,166 @@
+<!-- ============ HEADER ============ -->
 <div align="center">
-  <h1>Hi there, I'm Davide Cipolla 👋</h1>
-  <h3>Computer Science Student & Developer</h3>
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&height=50&lines=Building+web+applications+%26+software;Turning+ideas+into+practical+solutions;Always+learning+new+technologies" alt="Typing SVG" />
-  </a>
+<img width="100%" src="assets/banner.svg" alt="Davide Cipolla: computer science student and full-stack developer" />
 
-  <br />
+<br/>
 
-  <a href="https://dav-cip.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-dav--cip.github.io-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/cipolladavide" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Davide%20Cipolla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:cipolla.dav@gmail.com">
-    <img src="https://img.shields.io/badge/Email-cipolla.dav%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+<a href="https://dav-cip.github.io/"><img src="https://img.shields.io/badge/Portfolio-dav--cip.github.io-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/cipolladavide"><img src="https://img.shields.io/badge/LinkedIn-Davide%20Cipolla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:cipolla.dav@gmail.com"><img src="https://img.shields.io/badge/Email-cipolla.dav%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
 </div>
 
----
+<br/>
 
-### 🚀 About Me
+## 👨‍💻 About me
 
-I'm a **Computer Science student at CEGEP** who enjoys programming, building applications, and exploring new technologies. I love solving problems, experimenting with different tools, and turning ideas into practical projects.
+I'm a Computer Science student at CEGEP who loves turning ideas into things people can actually use. I'm especially into AI, and I like building things end to end, from a React front end and a FastAPI backend to an ESP32 on a breadboard. Clean interfaces, solid APIs, and the moment a messy problem finally clicks are what keep me going.
 
-```ts
-const developer = {
-  name: "Davide Cipolla",
-  role: "Computer Science Student & Developer",
-  portfolio: "[https://dav-cip.github.io/](https://dav-cip.github.io/)",
-  learning: true,
-  building: "Full-stack web apps & practical software"
-};
+### What I'm working on
+
+* 🧩 AIE-Platform, my current project
+* 🌐 [My portfolio](https://dav-cip.github.io/): React 19 and TypeScript, with live GitHub API data, build-time SEO generation, and CI/CD through GitHub Actions
+* 🤖 Exploring AI and how to build useful things with it
+* 💼 Open to internships, collaborations, and hackathons
+
+<br/>
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<b>Languages</b>
+
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="52" height="52" alt="TypeScript" /><br/>
+      <sub><b>TypeScript</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=js&theme=dark" width="52" height="52" alt="JavaScript" /><br/>
+      <sub><b>JavaScript</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=py&theme=dark" width="52" height="52" alt="Python" /><br/>
+      <sub><b>Python</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=java&theme=dark" width="52" height="52" alt="Java" /><br/>
+      <sub><b>Java</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="52" height="52" alt="SQL" /><br/>
+      <sub><b>SQL</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=html&theme=dark" width="52" height="52" alt="HTML5" /><br/>
+      <sub><b>HTML5</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=css&theme=dark" width="52" height="52" alt="CSS3" /><br/>
+      <sub><b>CSS3</b></sub>
+    </td>
+  </tr>
+</table>
+
+<b>Frontend & backend</b>
+
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=react&theme=dark" width="52" height="52" alt="React" /><br/>
+      <sub><b>React</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=vite&theme=dark" width="52" height="52" alt="Vite" /><br/>
+      <sub><b>Vite</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="52" height="52" alt="FastAPI" /><br/>
+      <sub><b>FastAPI</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="52" height="52" alt="SQLite" /><br/>
+      <sub><b>SQLite</b></sub>
+    </td>
+  </tr>
+</table>
+
+<b>Embedded</b>
+
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=arduino&theme=dark" width="52" height="52" alt="Arduino" /><br/>
+      <sub><b>Arduino ESP32</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=py&theme=dark" width="52" height="52" alt="MicroPython" /><br/>
+      <sub><b>MicroPython</b></sub>
+    </td>
+  </tr>
+</table>
+
+<b>Workflow & tools</b>
+
+<table>
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=git&theme=dark" width="52" height="52" alt="Git" /><br/>
+      <sub><b>Git</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=github&theme=dark" width="52" height="52" alt="GitHub" /><br/>
+      <sub><b>GitHub</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="52" height="52" alt="GitHub Actions" /><br/>
+      <sub><b>GitHub Actions</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=eslint&theme=dark" width="52" height="52" alt="ESLint" /><br/>
+      <sub><b>ESLint</b></sub>
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="52" height="52" alt="VS Code" /><br/>
+      <sub><b>VS Code</b></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+## 🚀 Featured projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [graph-your-x](https://github.com/GermanViter/graph-your-x) (hackathon project) | Interactive learning-path planner: pick a goal, see every prerequisite on the way, track completed courses, and build your own roadmap | React · TypeScript · Python · FastAPI · SQLite · Vite |
+| [ProGamble](https://github.com/dav-cip/ProGamble) (school project) | Pocket European roulette casino (virtual points only) on an Arduino Nano ESP32, with PIR presence auto-wake, light-adaptive brightness and sound, a 3.2" TFT and a 16-LED ring | MicroPython · Arduino Nano ESP32 |
+| [dav-cip.github.io](https://github.com/dav-cip/dav-cip.github.io) · [live](https://dav-cip.github.io/) | My personal portfolio, with live GitHub API integration, tech filtering, build-time SEO generation, and CI/CD | React 19 · TypeScript · Vite · GitHub Actions |
+
+<br/>
+
+## 🧠 How I like to build
+
+```mermaid
+flowchart LR
+    A[💡 Idea] --> B[🧩 Break it down]
+    B --> C[⚙️ Build]
+    C --> D[🚀 Ship]
+    D --> E[📖 Learn]
+    E --> A
 ```
 
-- 🔭 Currently building web applications and sharpening my full-stack skills
-- 🌱 Exploring modern frontend architectures, backend APIs, and developer tooling
-- 🌐 Check out my live portfolio at **[dav-cip.github.io](https://dav-cip.github.io/)**
-- 📫 Reach me at **[cipolla.dav@gmail.com](mailto:cipolla.dav@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/cipolladavide)**
+<br/>
 
----
+## 📫 Let's connect
 
-### 🛠️ Languages & Tech Stack
+Got an idea, an internship, or a hackathon team that needs a developer? I'd love to hear from you.
 
-**Languages**
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+**[Portfolio](https://dav-cip.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/cipolladavide)** · **[cipolla.dav@gmail.com](mailto:cipolla.dav@gmail.com)**
 
-**Frameworks, Databases & Tools**
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
-
----
-
-### 📌 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[graph-your-x](https://github.com/dav-cip/graph-your-x)** | An interactive learning-path planner that visualizes prerequisites needed to reach a learning goal, tracks completed courses, and builds custom roadmaps. | `React` `TypeScript` `Python` `FastAPI` `SQLite` `Vite` `CSS` |
-| **[dav-cip.github.io](https://github.com/dav-cip/dav-cip.github.io)** | Personal developer portfolio featuring live GitHub API integration, tech filtering, automated build-time SEO generation, and CI/CD via GitHub Actions. | `React 19` `TypeScript` `Vite` `CSS` `GitHub Actions` |
-
----
-
-### 📊 GitHub Stats & Metrics
-
-<p align="center">
-  <img height="180px" src="https://github-stats-alpha.vercel.app/api?username=dav-cip&cc=000&tc=fff&ic=38BDF8&bc=30363D" alt="Davide's GitHub Stats" />
-  <img height="180px" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dav-cip&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dav-cip&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dav-cip&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</p>
+<img width="100%" src="assets/footer.svg" alt="Thanks for stopping by" />
