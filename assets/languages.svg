@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="256" viewBox="0 0 520 256" role="img" aria-label="Top languages">
+<title>Top languages</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0F1E"/><stop offset="1" stop-color="#131C3A"/></linearGradient></defs>
+<rect width="520" height="256" rx="18" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="519" height="255" rx="17.5" fill="none" stroke="#1E293B"/>
+<text x="32" y="48" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#38BDF8">&gt; languages</text>
+<text x="32" y="94" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#E2E8F0">Python</text>
+<rect x="168" y="85" width="262" height="8" rx="4" fill="#1E293B"/>
+<rect x="168" y="85" width="148.0" height="8" rx="4" fill="#3572A5"/>
+<text x="488" y="94" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#94A3B8">56.5%</text>
+<text x="32" y="121" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#E2E8F0">JavaScript</text>
+<rect x="168" y="112" width="262" height="8" rx="4" fill="#1E293B"/>
+<rect x="168" y="112" width="98.7" height="8" rx="4" fill="#f1e05a"/>
+<text x="488" y="121" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#94A3B8">37.7%</text>
+<text x="32" y="148" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#E2E8F0">CSS</text>
+<rect x="168" y="139" width="262" height="8" rx="4" fill="#1E293B"/>
+<rect x="168" y="139" width="10.8" height="8" rx="4" fill="#663399"/>
+<text x="488" y="148" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#94A3B8">4.1%</text>
+<text x="32" y="175" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#E2E8F0">HTML</text>
+<rect x="168" y="166" width="262" height="8" rx="4" fill="#1E293B"/>
+<rect x="168" y="166" width="6.0" height="8" rx="4" fill="#e34c26"/>
+<text x="488" y="175" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#94A3B8">1.7%</text>
+<text x="488" y="242" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#475569">updated 2026-12-20</text>
+</svg>
