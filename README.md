@@ -144,6 +144,19 @@ I'm a Computer Science student at CEGEP who loves turning ideas into things peop
 
 <br/>
 
+## 📊 GitHub stats
+
+<div align="center">
+
+<img width="49%" src="assets/stats.svg" alt="GitHub stats: commits, pull requests, issues and stars" />
+<img width="49%" src="assets/languages.svg" alt="Most used languages" />
+
+<img width="100%" src="assets/activity.svg" alt="Contribution activity over the last year" />
+
+</div>
+
+<br/>
+
 ## 🧠 How I like to build
 
 ```mermaid
