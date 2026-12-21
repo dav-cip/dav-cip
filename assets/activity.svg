@@ -4,16 +4,16 @@
 <rect width="1040" height="270" rx="18" fill="url(#bg)"/>
 <rect x=".5" y=".5" width="1039" height="269" rx="17.5" fill="none" stroke="#1E293B"/>
 <text x="32" y="48" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="17" fill="#38BDF8">&gt; activity</text>
-<text x="1008" y="48" text-anchor="end" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#94A3B8">142 contributions in the last year</text>
+<text x="1008" y="48" text-anchor="end" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif" font-size="14" fill="#94A3B8">147 contributions in the last year</text>
 <line x1="64" y1="204.0" x2="1000" y2="204.0" stroke="#1E293B" stroke-width="1"/>
 <text x="54" y="208.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748B">0</text>
 <line x1="64" y1="144.0" x2="1000" y2="144.0" stroke="#1E293B" stroke-width="1"/>
 <text x="54" y="148.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748B">26</text>
 <line x1="64" y1="84.0" x2="1000" y2="84.0" stroke="#1E293B" stroke-width="1"/>
 <text x="54" y="88.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748B">52</text>
-<polygon points="64,204 64.0,204.0 82.0,204.0 100.0,204.0 118.0,204.0 136.0,204.0 154.0,204.0 172.0,204.0 190.0,204.0 208.0,204.0 226.0,204.0 244.0,204.0 262.0,204.0 280.0,204.0 298.0,204.0 316.0,204.0 334.0,204.0 352.0,204.0 370.0,201.7 388.0,204.0 406.0,204.0 424.0,204.0 442.0,204.0 460.0,204.0 478.0,204.0 496.0,204.0 514.0,204.0 532.0,204.0 550.0,204.0 568.0,204.0 586.0,204.0 604.0,204.0 622.0,204.0 640.0,204.0 658.0,204.0 676.0,204.0 694.0,204.0 712.0,204.0 730.0,204.0 748.0,204.0 766.0,204.0 784.0,204.0 802.0,204.0 820.0,204.0 838.0,204.0 856.0,204.0 874.0,204.0 892.0,164.8 910.0,178.6 928.0,194.8 946.0,111.7 964.0,86.3 982.0,176.3 1000.0,190.2 1000.0,204" fill="url(#area)"/>
-<polyline points="64.0,204.0 82.0,204.0 100.0,204.0 118.0,204.0 136.0,204.0 154.0,204.0 172.0,204.0 190.0,204.0 208.0,204.0 226.0,204.0 244.0,204.0 262.0,204.0 280.0,204.0 298.0,204.0 316.0,204.0 334.0,204.0 352.0,204.0 370.0,201.7 388.0,204.0 406.0,204.0 424.0,204.0 442.0,204.0 460.0,204.0 478.0,204.0 496.0,204.0 514.0,204.0 532.0,204.0 550.0,204.0 568.0,204.0 586.0,204.0 604.0,204.0 622.0,204.0 640.0,204.0 658.0,204.0 676.0,204.0 694.0,204.0 712.0,204.0 730.0,204.0 748.0,204.0 766.0,204.0 784.0,204.0 802.0,204.0 820.0,204.0 838.0,204.0 856.0,204.0 874.0,204.0 892.0,164.8 910.0,178.6 928.0,194.8 946.0,111.7 964.0,86.3 982.0,176.3 1000.0,190.2" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="1000.0" cy="190.2" r="4.5" fill="#A78BFA"/>
+<polygon points="64,204 64.0,204.0 82.0,204.0 100.0,204.0 118.0,204.0 136.0,204.0 154.0,204.0 172.0,204.0 190.0,204.0 208.0,204.0 226.0,204.0 244.0,204.0 262.0,204.0 280.0,204.0 298.0,204.0 316.0,204.0 334.0,204.0 352.0,204.0 370.0,201.7 388.0,204.0 406.0,204.0 424.0,204.0 442.0,204.0 460.0,204.0 478.0,204.0 496.0,204.0 514.0,204.0 532.0,204.0 550.0,204.0 568.0,204.0 586.0,204.0 604.0,204.0 622.0,204.0 640.0,204.0 658.0,204.0 676.0,204.0 694.0,204.0 712.0,204.0 730.0,204.0 748.0,204.0 766.0,204.0 784.0,204.0 802.0,204.0 820.0,204.0 838.0,204.0 856.0,204.0 874.0,204.0 892.0,164.8 910.0,178.6 928.0,194.8 946.0,111.7 964.0,86.3 982.0,176.3 1000.0,178.6 1000.0,204" fill="url(#area)"/>
+<polyline points="64.0,204.0 82.0,204.0 100.0,204.0 118.0,204.0 136.0,204.0 154.0,204.0 172.0,204.0 190.0,204.0 208.0,204.0 226.0,204.0 244.0,204.0 262.0,204.0 280.0,204.0 298.0,204.0 316.0,204.0 334.0,204.0 352.0,204.0 370.0,201.7 388.0,204.0 406.0,204.0 424.0,204.0 442.0,204.0 460.0,204.0 478.0,204.0 496.0,204.0 514.0,204.0 532.0,204.0 550.0,204.0 568.0,204.0 586.0,204.0 604.0,204.0 622.0,204.0 640.0,204.0 658.0,204.0 676.0,204.0 694.0,204.0 712.0,204.0 730.0,204.0 748.0,204.0 766.0,204.0 784.0,204.0 802.0,204.0 820.0,204.0 838.0,204.0 856.0,204.0 874.0,204.0 892.0,164.8 910.0,178.6 928.0,194.8 946.0,111.7 964.0,86.3 982.0,176.3 1000.0,178.6" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1000.0" cy="178.6" r="4.5" fill="#A78BFA"/>
 <text x="64.0" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748B">Dec</text>
 <text x="172.0" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748B">Feb</text>
 <text x="244.0" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748B">Mar</text>
@@ -26,5 +26,5 @@
 <text x="802.0" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748B">Oct</text>
 <text x="874.0" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748B">Nov</text>
 <text x="964.0" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#64748B">Dec</text>
-<text x="1008" y="256" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#475569">updated 2026-12-20</text>
+<text x="1008" y="256" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#475569">updated 2026-12-21</text>
 </svg>
